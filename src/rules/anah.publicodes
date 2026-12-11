@@ -4,7 +4,7 @@ Anah:
     L'[Anah](https://www.anah.gouv.fr/) a pour mission d'améliorer le parc privé
     de logements existants. Elle accorde des aides financières aux propriétaires
     et accompagne les collectivités dans la mise en œuvre de leur politique de
-    l'habitat privé. 
+    l'habitat privé.
 
 Anah . plafond ménage modeste:
   description: >
@@ -26,7 +26,7 @@ Anah . plafond ménage modeste:
               alors: 58981 €/an
             - si: foyer . personnes = 5
               alors: 67473 €/an
-            - sinon: 67473 €/an + (foyer . personnes - 5) * 8486 €/personne/an
+            - sinon: 67473 €/an + (foyer . personnes - 5 personne) * 8486 €/personne/an
       - sinon:
           # Hors Ile-de-France
           variations:
@@ -40,7 +40,7 @@ Anah . plafond ménage modeste:
               alors: 44802 €/an
             - si: foyer . personnes = 5
               alors: 51281 €/an
-            - sinon: 51281 €/an + (foyer . personnes - 5) * 6462 €/personne/an
+            - sinon: 51281 €/an + (foyer . personnes - 5 personne) * 6462 €/personne/an
   note: >
     ### Source
 

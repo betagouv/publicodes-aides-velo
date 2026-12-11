@@ -1,0 +1,10 @@
+allowBuilds:
+  bun: true
+  esbuild: true
+# @publicodes/cli published on pkg.pr.new declares its platform binaries
+# (@publicodes/cli-darwin-arm64, …) as URL dependencies.
+blockExoticSubdeps: false
+# The `publicodes2` bin is declared by the platform package, an optional
+# dependency of @publicodes/cli: hoist it so the bin lands in node_modules/.bin.
+publicHoistPattern:
+  - '@publicodes/cli-*'

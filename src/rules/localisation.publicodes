@@ -1,14 +1,3 @@
-# importer!:
-#   depuis:
-#     nom: "@betagouv/publicodes-decoupage-administratif"
-#     url: https://github.com/betagouv/publicodes-decoupage-administratif
-#   dans: localisation
-#   les règles:
-#     - commune . code
-#     - epci . nom
-#     - département . code
-#     - région . code
-#
 localisation:
   titre: Paramètres de localisation
   description: >
@@ -25,9 +14,7 @@ localisation:
     d'un code postal.
 
 localisation . code insee:
-  type: texte
   titre: Code INSEE
-  par défaut: ""
   note: >
     Voir [Code officiel
     géographique](https://fr.wikipedia.org/wiki/Code_officiel_g%C3%A9ographique)
@@ -35,9 +22,7 @@ localisation . code insee:
     question: Quel est le code INSEE de votre commune ?
 
 localisation . epci:
-  type: texte
   titre: Etablissement public de coopération intercommunale (EPCI)
-  par défaut: ""
   description: >
     ### Définition
 
@@ -58,39 +43,35 @@ localisation . epci:
     question: Quel est l'EPCI de votre commune ?
 
 localisation . département:
-  type: texte
   titre: Code du département
-  par défaut: ""
   meta:
     question: Quel est le code de votre département ?
 
 localisation . région:
-  type: texte
   titre: Code de la région
-  par défaut: ""
   meta:
     question: Quel est le code de votre région ?
 
 localisation . pays:
-  meta:
-    question: Quel est le votre pays ?
-  une possibilité:
-    - France
-    - Monaco
-    - Luxembourg
   par défaut:
     variations:
       - si: code insee = '99138'
-        alors: "Monaco"
+        alors: 'Monaco'
       - si: code insee = '99137'
-        alors: "Luxembourg"
-      - sinon: "France"
+        alors: 'Luxembourg'
+      - sinon: 'France'
   avec:
     France:
     Monaco:
     Luxembourg:
 
-
+  type:
+    une possibilité:
+      - 'France'
+      - 'Monaco'
+      - 'Luxembourg'
+  meta:
+    question: Quel est le votre pays ?
 localisation . ZFE:
   type: booléen
   par défaut: non

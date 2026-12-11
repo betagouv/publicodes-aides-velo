@@ -30,7 +30,8 @@
     "publicodes-build"
   ],
   "scripts": {
-    "compile:rules": "publicodes compile src/rules/*.publicodes",
+    "compile:v2": "publicodes2 compile src/rules",
+    "compile:rules": "publicodes compile src/rules-v1/*.publicodes",
     "generate": "bun run compile:rules && bun scripts/generate.js",
     "pretest": "bun run generate",
     "test": "vitest run",
@@ -42,8 +43,8 @@
   },
   "dependencies": {
     "@etalab/decoupage-administratif": "^5.2.0",
-    "@publicodes/cli": "file:../../publicodes/publicodes/packages/cli",
-    "@publicodes/runtime": "file:../../publicodes/publicodes/packages/runtime",
+    "@publicodes/cli": "https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942",
+    "@publicodes/codemod": "https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@914",
     "publicodes": "^1.8.5"
   },
   "devDependencies": {

@@ -5,16 +5,17 @@ vélo:
 # règle booléenne supplémentaire.
 # TODO: à refactorer avec `une possibilité`
 vélo . type:
-  une possibilité:
-    - mécanique simple
-    - électrique
-    - cargo
-    - cargo électrique
-    - pliant
-    - pliant électrique
-    - motorisation
-    - adapté
-  par défaut: "électrique"
+  par défaut: 'électrique'
+  type:
+    une possibilité:
+      - 'mécanique simple'
+      - 'électrique'
+      - 'cargo'
+      - 'cargo électrique'
+      - 'pliant'
+      - 'pliant électrique'
+      - 'motorisation'
+      - 'adapté'
   meta:
     question: Quel type de vélo souhaitez-vous acheter ?
 
@@ -93,10 +94,7 @@ vélo . état:
   description: >
     Par occasion est généralement entendu un vélo reconditionné acheté auprès
     d'un revendeur agréé.
-  par défaut: "neuf"
-  une possibilité:
-    - neuf
-    - occasion
+  par défaut: 'neuf'
   avec:
     neuf:
       titre: Vélo neuf
@@ -104,18 +102,25 @@ vélo . état:
     occasion:
       titre: Vélo d'occasion
       valeur: état = 'occasion'
+  type:
+    une possibilité:
+      - 'neuf'
+      - 'occasion'
   meta:
     question: S'agit-t-il d'un vélo neuf ou d'occasion ?
 
 vélo . prix:
+  type: nombre
   unité: €
   par défaut: prix pour maximiser les aides
-  plancher: 1€
+  plancher: 1 €
   meta:
     question:
       variations:
         - si: vélo . type = 'motorisation'
+          # prettier-ignore
           alors: "Quel est le prix du kit de motorisation ?"
+        # prettier-ignore
         - sinon: "Quel est le prix du vélo ?"
 
 vélo . taux TVA:
@@ -125,20 +130,23 @@ vélo . taux TVA:
     - sinon: 20%
 
 vélo . prix . HT:
-  valeur: prix / (100% + taux TVA)
+  valeur: prix / (1 + taux TVA)
 
-# TODO: le remplacement devrait être fait au niveau de chacune des aides
 vélo . prix pour maximiser les aides:
+  type: nombre
   variations:
-    - si: localisation . epci = "CA Mauges Communauté"
-      alors: 
+    - si: localisation . epci = 'CA Bourges Plus'
+      alors:
         variations:
-          - si: vélo . état . occasion
-            alors: 
-              variations:
-                - si: vélo . cargo
-                  alors: 1000 €
-                - sinon: 300 €
+          - si: vélo . cargo
+            alors: 6000 €
+          - si: vélo . pliant
+            alors: 1500 €
+          - si: vélo . électrique
+            alors: 2500 €
+          - si: vélo . mécanique simple
+            alors: 1000 €
+          - sinon: 5000 €
     - si: localisation . epci = 'CU Perpignan Méditerranée Métropole'
       alors:
         variations:
@@ -155,21 +163,25 @@ vélo . prix pour maximiser les aides:
       alors: 2900 €
     - si: localisation . code insee = '67218'
       alors: 800 €
-    - si: localisation . epci = "CA du Pays de Laon"
+    - si: localisation . epci = 'CA du Pays de Laon'
       alors:
         variations:
           - si: vélo . cargo
             alors: 5000 €
           - sinon: 3000 €
-    - si: localisation . epci = "CC du Genevois"
+    - si: localisation . epci = 'CC du Genevois'
       alors:
         variations:
           - si: vélo . mécanique
             alors: 1500 €
           - sinon: 4000 €
-    - si: localisation . epci = "CC Coeur de Savoie"
-      alors: 3500 €
-    - si: localisation . epci = "CA du Grand Chambéry"
+    - si: localisation . epci = 'CC Coeur de Savoie'
+      alors:
+        variations:
+          - si: vélo . cargo électrique
+            alors: 5500 €
+          - sinon: 3500 €
+    - si: localisation . epci = 'CA du Grand Chambéry'
       alors:
         variations:
           - si: vélo . cargo
@@ -192,7 +204,6 @@ vélo . prix pour maximiser les aides:
         une de ces conditions:
           - localisation . epci = 'CA du Grand Annecy'
           - localisation . epci = 'CA Luberon Monts de Vaucluse'
-          - localisation . epci = 'CA Tarbes-Lourdes-Pyrénées'
           - localisation . epci = 'CC Saint-Marcellin Vercors Isère Communauté'
           - localisation . epci = 'CC Le Grésivaudan'
       alors: 1000 €
@@ -200,6 +211,7 @@ vélo . prix pour maximiser les aides:
         une de ces conditions:
           - localisation . epci = 'CC Haut Val de Sèvre'
           - localisation . epci = 'Métropole Rouen Normandie'
+          - localisation . epci = 'CA de Blois Agglopolys'
       alors: 2000 €
     - si:
         une de ces conditions:
@@ -209,7 +221,7 @@ vélo . prix pour maximiser les aides:
     - si:
         une de ces conditions:
           - toutes ces conditions:
-              - localisation . epci = "CC de la Plaine de l'Ain"
+              - localisation . epci = 'CC de la Plaine de l\'Ain'
               - vélo . électrique
       alors: 2500 €
     - si:
@@ -239,4 +251,14 @@ vélo . prix pour maximiser les aides:
       alors: 3000 €
     - si: localisation . epci = 'CA Annemasse-Les Voirons-Agglomération'
       alors: 4500 €
+    - si:
+        toutes ces conditions:
+          - localisation . epci = 'CC du Pays de l\'Arbresle (CCPA)'
+          - vélo . électrique
+      alors: 3000 €
+    - si:
+        toutes ces conditions:
+          - localisation . epci = 'CA Tarbes-Lourdes-Pyrénées'
+          - vélo . électrique simple
+      alors: 2000 €
     - sinon: 5000 €

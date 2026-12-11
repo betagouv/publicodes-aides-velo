@@ -9,6 +9,7 @@ revenu fiscal de référence par part:
     Voir également le [calcul du quotient
     familial](https://www.economie.gouv.fr/particuliers/quotient-familial).
   valeur: revenu de référence / nombre de parts
+  unité: €/an
   avec:
     revenu de référence:
       type: nombre
@@ -31,7 +32,7 @@ revenu fiscal de référence par part:
 
         Voir également le [calcul du quotient
         familial](https://www.economie.gouv.fr/particuliers/quotient-familial).
-      par défaut: 1
+      par défaut: foyer . personnes / 1 personne
       plancher: 1
       meta:
         question: Combien de parts fiscales représente votre foyer fiscal ?
