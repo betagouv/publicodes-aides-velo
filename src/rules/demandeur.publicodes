@@ -56,38 +56,38 @@ demandeur . en situation de handicap:
     question: Êtes-vous en situation de handicap ?
 
 demandeur . statut:
-  par défaut: 'autre'
+  par défaut: "autre"
   avec:
     étudiant:
       titre: Étudiant·e
-      valeur: statut = 'étudiant'
+      valeur: statut = "étudiant"
     apprenti:
       titre: Apprenti·e
-      valeur: statut = 'apprenti'
+      valeur: statut = "apprenti"
     demandeur d'emploi:
       titre: Demandeur·euse d'emploi
-      valeur: statut = 'demandeur d\'emploi'
+      valeur: statut = "demandeur d'emploi"
     salarié:
       titre: Salarié·e
-      valeur: statut = 'salarié'
+      valeur: statut = "salarié"
     retraité:
       titre: Retraité·e
-      valeur: statut = 'retraité'
+      valeur: statut = "retraité"
     reconversion:
       titre: En reconversion
-      valeur: statut = 'reconversion'
+      valeur: statut = "reconversion"
     autre:
       titre: Autre
-      valeur: statut = 'autre'
+      valeur: statut = "autre"
   type:
     une possibilité:
-      - 'étudiant'
-      - 'apprenti'
-      - 'demandeur d''emploi'
-      - 'salarié'
-      - 'retraité'
-      - 'reconversion'
-      - 'autre'
+      - "étudiant"
+      - "apprenti"
+      - "demandeur d'emploi"
+      - "salarié"
+      - "retraité"
+      - "reconversion"
+      - "autre"
   meta:
     question: Quel est votre statut ?
 
@@ -97,7 +97,7 @@ demandeur . âge:
   unité: an
   note: >
     Il se pourrait que certaines règles soient conditionnées par l'âge du
-    demandeur mais que ce ne soit pas pris en compte dans toutes les règles. 
+    demandeur mais que ce ne soit pas pris en compte dans toutes les règles.
   meta:
     question: Quel est votre âge ?
 

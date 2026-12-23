@@ -55,11 +55,11 @@ localisation . région:
 localisation . pays:
   par défaut:
     variations:
-      - si: code insee = '99138'
-        alors: 'Monaco'
-      - si: code insee = '99137'
-        alors: 'Luxembourg'
-      - sinon: 'France'
+      - si: code insee = "99138"
+        alors: "Monaco"
+      - si: code insee = "99137"
+        alors: "Luxembourg"
+      - sinon: "France"
   avec:
     France:
     Monaco:
@@ -67,9 +67,9 @@ localisation . pays:
 
   type:
     une possibilité:
-      - 'France'
-      - 'Monaco'
-      - 'Luxembourg'
+      - "France"
+      - "Monaco"
+      - "Luxembourg"
   meta:
     question: Quel est le votre pays ?
 localisation . ZFE:

@@ -5,46 +5,46 @@ vélo:
 # règle booléenne supplémentaire.
 # TODO: à refactorer avec `une possibilité`
 vélo . type:
-  par défaut: 'électrique'
+  par défaut: "électrique"
   type:
     une possibilité:
-      - 'mécanique simple'
-      - 'électrique'
-      - 'cargo'
-      - 'cargo électrique'
-      - 'pliant'
-      - 'pliant électrique'
-      - 'motorisation'
-      - 'adapté'
+      - "mécanique simple"
+      - "électrique"
+      - "cargo"
+      - "cargo électrique"
+      - "pliant"
+      - "pliant électrique"
+      - "motorisation"
+      - "adapté"
   meta:
     question: Quel type de vélo souhaitez-vous acheter ?
 
 vélo . adapté:
-  valeur: vélo . type = 'adapté'
+  valeur: vélo . type = "adapté"
   note: >
     Pour plus d'informations, voir cet
     [article](https://www.monparcourshandicap.gouv.fr/actualite/velo-adapte-au-handicap-quel-materiel-choisir-et-comment-le-financer).
 
 vélo . mécanique simple:
-  valeur: vélo . type = 'mécanique simple'
+  valeur: vélo . type = "mécanique simple"
 
 vélo . électrique simple:
-  valeur: vélo . type = 'électrique'
+  valeur: vélo . type = "électrique"
 
 # NOTE: souhaitons-nous inclure les vélos adaptés ?
 vélo . électrique:
   valeur:
     une de ces conditions:
-      - vélo . type = 'électrique'
-      - vélo . type = 'cargo électrique'
-      - vélo . type = 'pliant électrique'
+      - vélo . type = "électrique"
+      - vélo . type = "cargo électrique"
+      - vélo . type = "pliant électrique"
 
 vélo . mécanique:
   valeur:
     une de ces conditions:
-      - vélo . type = 'mécanique simple'
-      - vélo . type = 'pliant'
-      - vélo . type = 'cargo'
+      - vélo . type = "mécanique simple"
+      - vélo . type = "pliant"
+      - vélo . type = "cargo"
 
 vélo . électrique ou mécanique:
   valeur:
@@ -55,29 +55,29 @@ vélo . électrique ou mécanique:
 vélo . cargo:
   valeur:
     une de ces conditions:
-      - vélo . type = 'cargo'
-      - vélo . type = 'cargo électrique'
+      - vélo . type = "cargo"
+      - vélo . type = "cargo électrique"
 
 vélo . cargo électrique:
-  valeur: vélo . type = 'cargo électrique'
+  valeur: vélo . type = "cargo électrique"
 
 vélo . cargo mécanique:
-  valeur: vélo . type = 'cargo'
+  valeur: vélo . type = "cargo"
 
 vélo . pliant mécanique:
-  valeur: vélo . type = 'pliant'
+  valeur: vélo . type = "pliant"
 
 vélo . pliant:
   valeur:
     une de ces conditions:
-      - vélo . type = 'pliant'
-      - vélo . type = 'pliant électrique'
+      - vélo . type = "pliant"
+      - vélo . type = "pliant électrique"
 
 vélo . pliant électrique:
-  valeur: vélo . type = 'pliant électrique'
+  valeur: vélo . type = "pliant électrique"
 
 vélo . motorisation:
-  valeur: vélo . type = 'motorisation'
+  valeur: vélo . type = "motorisation"
   description: >
     Un kit de conversion permet de transformer un vélo mécanique classique en
     vélo à assistance électrique. Il est constitué d'un moteur électrique, d'une
@@ -94,18 +94,18 @@ vélo . état:
   description: >
     Par occasion est généralement entendu un vélo reconditionné acheté auprès
     d'un revendeur agréé.
-  par défaut: 'neuf'
+  par défaut: "neuf"
   avec:
     neuf:
       titre: Vélo neuf
-      valeur: état = 'neuf'
+      valeur: état = "neuf"
     occasion:
       titre: Vélo d'occasion
-      valeur: état = 'occasion'
+      valeur: état = "occasion"
   type:
     une possibilité:
-      - 'neuf'
-      - 'occasion'
+      - "neuf"
+      - "occasion"
   meta:
     question: S'agit-t-il d'un vélo neuf ou d'occasion ?
 
@@ -117,15 +117,13 @@ vélo . prix:
   meta:
     question:
       variations:
-        - si: vélo . type = 'motorisation'
-          # prettier-ignore
+        - si: vélo . type = "motorisation"
           alors: "Quel est le prix du kit de motorisation ?"
-        # prettier-ignore
         - sinon: "Quel est le prix du vélo ?"
 
 vélo . taux TVA:
   variations:
-    - si: localisation . pays = 'Luxembourg'
+    - si: localisation . pays = "Luxembourg"
       alors: 17%
     - sinon: 20%
 
@@ -135,7 +133,7 @@ vélo . prix . HT:
 vélo . prix pour maximiser les aides:
   type: nombre
   variations:
-    - si: localisation . epci = 'CA Bourges Plus'
+    - si: localisation . epci = "CA Bourges Plus"
       alors:
         variations:
           - si: vélo . cargo
@@ -147,7 +145,7 @@ vélo . prix pour maximiser les aides:
           - si: vélo . mécanique simple
             alors: 1000 €
           - sinon: 5000 €
-    - si: localisation . epci = 'CU Perpignan Méditerranée Métropole'
+    - si: localisation . epci = "CU Perpignan Méditerranée Métropole"
       alors:
         variations:
           - si: vélo . adapté
@@ -159,35 +157,35 @@ vélo . prix pour maximiser les aides:
           - si: vélo . électrique
             alors: 2500 €
           - sinon: 1500 €
-    - si: localisation . epci = 'CA Sète Agglopôle Méditerranée'
+    - si: localisation . epci = "CA Sète Agglopôle Méditerranée"
       alors: 2900 €
-    - si: localisation . code insee = '67218'
+    - si: localisation . code insee = "67218"
       alors: 800 €
-    - si: localisation . epci = 'CA du Pays de Laon'
+    - si: localisation . epci = "CA du Pays de Laon"
       alors:
         variations:
           - si: vélo . cargo
             alors: 5000 €
           - sinon: 3000 €
-    - si: localisation . epci = 'CC du Genevois'
+    - si: localisation . epci = "CC du Genevois"
       alors:
         variations:
           - si: vélo . mécanique
             alors: 1500 €
           - sinon: 4000 €
-    - si: localisation . epci = 'CC Coeur de Savoie'
+    - si: localisation . epci = "CC Coeur de Savoie"
       alors:
         variations:
           - si: vélo . cargo électrique
             alors: 5500 €
           - sinon: 3500 €
-    - si: localisation . epci = 'CA du Grand Chambéry'
+    - si: localisation . epci = "CA du Grand Chambéry"
       alors:
         variations:
           - si: vélo . cargo
             alors: 6000 €
           - sinon: 3500 €
-    - si: localisation . epci = 'CA de Nevers'
+    - si: localisation . epci = "CA de Nevers"
       alors:
         variations:
           - si: vélo . cargo
@@ -202,63 +200,63 @@ vélo . prix pour maximiser les aides:
           - sinon: 3000€
     - si:
         une de ces conditions:
-          - localisation . epci = 'CA du Grand Annecy'
-          - localisation . epci = 'CA Luberon Monts de Vaucluse'
-          - localisation . epci = 'CC Saint-Marcellin Vercors Isère Communauté'
-          - localisation . epci = 'CC Le Grésivaudan'
+          - localisation . epci = "CA du Grand Annecy"
+          - localisation . epci = "CA Luberon Monts de Vaucluse"
+          - localisation . epci = "CC Saint-Marcellin Vercors Isère Communauté"
+          - localisation . epci = "CC Le Grésivaudan"
       alors: 1000 €
     - si:
         une de ces conditions:
-          - localisation . epci = 'CC Haut Val de Sèvre'
-          - localisation . epci = 'Métropole Rouen Normandie'
-          - localisation . epci = 'CA de Blois Agglopolys'
+          - localisation . epci = "CC Haut Val de Sèvre"
+          - localisation . epci = "Métropole Rouen Normandie"
+          - localisation . epci = "CA de Blois Agglopolys"
       alors: 2000 €
     - si:
         une de ces conditions:
-          - localisation . epci = 'CA La Roche sur Yon - Agglomération'
-          - localisation . epci = 'Grenoble-Alpes-Métropole'
+          - localisation . epci = "CA La Roche sur Yon - Agglomération"
+          - localisation . epci = "Grenoble-Alpes-Métropole"
       alors: 1500 €
     - si:
         une de ces conditions:
           - toutes ces conditions:
-              - localisation . epci = 'CC de la Plaine de l\'Ain'
+              - localisation . epci = "CC de la Plaine de l'Ain"
               - vélo . électrique
       alors: 2500 €
     - si:
         une de ces conditions:
-          - localisation . epci = 'CA Montluçon Communauté'
-          - localisation . epci = 'CC Loue-Lison'
-          - localisation . code insee = '14327'
-          - localisation . code insee = '14341'
+          - localisation . epci = "CA Montluçon Communauté"
+          - localisation . epci = "CC Loue-Lison"
+          - localisation . code insee = "14327"
+          - localisation . code insee = "14341"
       alors: 2400 €
     - si:
         toutes ces conditions:
-          - localisation . epci = 'Métropole de Lyon'
+          - localisation . epci = "Métropole de Lyon"
           - vélo . mécanique simple
           - vélo . état . occasion
       alors: 100€
     - si:
         une de ces conditions:
-          - localisation . département = '07'
-          - localisation . epci = 'CA Grand Lac'
-          - localisation . epci = 'CA Saint-Lô Agglo'
-          - localisation . epci = 'CA Saint-Louis Agglomération'
-          - localisation . epci = 'CC Les Balcons du Dauphiné'
-          - localisation . epci = 'CU Grand Besançon Métropole'
-          - localisation . epci = 'Métropole de Lyon'
-          - localisation . code insee = '38140'
-          - localisation . code insee = '73222'
+          - localisation . département = "07"
+          - localisation . epci = "CA Grand Lac"
+          - localisation . epci = "CA Saint-Lô Agglo"
+          - localisation . epci = "CA Saint-Louis Agglomération"
+          - localisation . epci = "CC Les Balcons du Dauphiné"
+          - localisation . epci = "CU Grand Besançon Métropole"
+          - localisation . epci = "Métropole de Lyon"
+          - localisation . code insee = "38140"
+          - localisation . code insee = "73222"
       alors: 3000 €
-    - si: localisation . epci = 'CA Annemasse-Les Voirons-Agglomération'
+    - si: localisation . epci = "CA Annemasse-Les Voirons-Agglomération"
       alors: 4500 €
     - si:
         toutes ces conditions:
-          - localisation . epci = 'CC du Pays de l\'Arbresle (CCPA)'
+          - localisation . epci = "CC du Pays de l'Arbresle (CCPA)"
           - vélo . électrique
       alors: 3000 €
     - si:
         toutes ces conditions:
-          - localisation . epci = 'CA Tarbes-Lourdes-Pyrénées'
+          - localisation . epci = "CA Tarbes-Lourdes-Pyrénées"
           - vélo . électrique simple
       alors: 2000 €
     - sinon: 5000 €

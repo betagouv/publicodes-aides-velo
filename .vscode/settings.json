@@ -1,12 +1,7 @@
 {
   "prettier.documentSelectors": ["**/*.publicodes"],
-  // Prettier réécrit toutes les quotes dans le style de `singleQuote` : ici en
-  // simple. Le scope `[yaml]` (langage des *.publicodes) évite de convertir le
-  // TS/JS du dépôt, formaté avec dprint.json en double. Pour préserver une
-  // écriture locale, préfixer le noeud (ou le fichier) de `# prettier-ignore`.
   "[yaml]": {
-    "editor.formatOnSave": true,
-    "prettier.singleQuote": true
+    "editor.formatOnSave": true
   },
   "editor.semanticTokenColorCustomizations": {
     "rules": {

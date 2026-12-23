@@ -13,7 +13,7 @@ aides . écully:
   titre: Ville d'Écully
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '69081'
+      - localisation . code insee = "69081"
       - une de ces conditions:
           - vélo . électrique
           - vélo . motorisation
@@ -27,7 +27,7 @@ aides . vesoul:
   titre: Vesoul agglo
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA de Vesoul'
+      - localisation . epci = "CA de Vesoul"
       - vélo . électrique
   valeur: 300€
   plafond: vélo . prix
@@ -42,7 +42,7 @@ aides . hangenbieten:
   titre: Ville de Hangenbieten
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '67182'
+      - localisation . code insee = "67182"
       - une de ces conditions:
           - vélo . cargo
           - vélo . électrique
@@ -63,7 +63,7 @@ aides . plobsheim:
   titre: Commune de Plobsheim
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '67378'
+      - localisation . code insee = "67378"
       - vélo . électrique
   valeur: 25% * vélo . prix
   plafond: 100€
@@ -76,7 +76,7 @@ aides . ouistreham:
   titre: Ouistreham Riva-Bella
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '14488'
+      - localisation . code insee = "14488"
       - vélo . électrique
   variations:
     - si: revenu fiscal de référence par part <= 21640 €/an
@@ -91,7 +91,7 @@ aides . département loire:
   titre: Département de la Loire
   applicable si:
     toutes ces conditions:
-      - localisation . département = '42'
+      - localisation . département = "42"
       - vélo . électrique
   valeur: 300 €
   plafond: vélo . prix
@@ -109,7 +109,7 @@ aides . ambert livradois forez:
     particulièrement adapté pour un relief de moyenne montagne.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Ambert Livradois Forez'
+      - localisation . epci = "CC Ambert Livradois Forez"
       - demandeur . âge . majeur
       - vélo . électrique
   variations:
@@ -128,7 +128,7 @@ aides . ardenne:
   titre: Ardenne Métropole
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA Ardenne Métropole'
+      - localisation . epci = "CA Ardenne Métropole"
       - vélo . électrique ou mécanique
   variations:
     - si: vélo . fabriqué en france
@@ -147,7 +147,7 @@ aides . chateaubriant derval:
   titre: Châteaubriant Derval Communauté de communes
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Châteaubriant-Derval'
+      - localisation . epci = "CC Châteaubriant-Derval"
       - vélo . électrique
   valeur: 100€
   meta:
@@ -157,7 +157,7 @@ aides . chateaubriant derval:
 aides . nevers:
   remplace: intercommunalité
   titre: Nevers Agglomération
-  applicable si: localisation . epci = 'CA de Nevers'
+  applicable si: localisation . epci = "CA de Nevers"
   valeur: 30% * vélo . prix
   plafond:
     variations:
@@ -187,7 +187,7 @@ aides . carvin:
   titre: Ville de Carvin
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '62215'
+      - localisation . code insee = "62215"
       - vélo . électrique ou mécanique
   valeur: 75% * vélo . prix
   plafond: 300€
@@ -198,7 +198,7 @@ aides . carvin:
 aides . brissac loire aubance:
   remplace: intercommunalité
   titre: Brissac Loire Aubance
-  applicable si: localisation . epci = 'CC Loire Layon Aubance'
+  applicable si: localisation . epci = "CC Loire Layon Aubance"
   variations:
     - si: vélo . cargo électrique
       alors: 350€
@@ -217,7 +217,7 @@ aides . haut-poitou:
   titre: Communauté de Communes du Haut-Poitou
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC du Haut-Poitou'
+      - localisation . epci = "CC du Haut-Poitou"
       - une de ces conditions:
           - vélo . électrique
           - vélo . pliant
@@ -232,7 +232,7 @@ aides . haut-poitou:
 aides . saint-jean-de-védas:
   remplace: commune
   titre: Ville de Saint-Jean-de-Védas
-  applicable si: localisation . code insee = '34270'
+  applicable si: localisation . code insee = "34270"
   variations:
     - si: vélo . cargo
       alors:
@@ -256,7 +256,7 @@ aides . quéven:
   titre: Ville de Quéven
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '56185'
+      - localisation . code insee = "56185"
       - vélo . électrique ou mécanique
   valeur: 30% * vélo . prix
   plafond: 100€
@@ -269,7 +269,7 @@ aides . pavilly:
   titre: Ville de Pavilly
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '76495'
+      - localisation . code insee = "76495"
       - une de ces conditions:
           - vélo . électrique
           - vélo . cargo
@@ -285,7 +285,7 @@ aides . elbeuf:
   titre: Ville d'Elbeuf
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '76231'
+      - localisation . code insee = "76231"
       - vélo . électrique ou mécanique
   variations:
     - si: vélo . mécanique
@@ -310,7 +310,7 @@ aides . brive:
     Aide sous forme d'un Chèque Vélo à demander avant d'acheter le vélo
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA du Bassin de Brive'
+      - localisation . epci = "CA du Bassin de Brive"
       - vélo . électrique
   valeur: 30% * vélo . prix
   plafond: 200€
@@ -322,7 +322,7 @@ aides . brive:
 aides . billy-berclau:
   remplace: commune
   titre: Ville de Billy-Berclau
-  applicable si: localisation . code insee = '62132'
+  applicable si: localisation . code insee = "62132"
   valeur: 20% * vélo . prix
   plafond:
     variations:
@@ -340,7 +340,7 @@ aides . feignies:
   titre: Ville de Feignies
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '59225'
+      - localisation . code insee = "59225"
       - vélo . électrique ou mécanique
   valeur: 150€
   plafond: vélo . prix
@@ -353,7 +353,7 @@ aides . fourmies:
   titre: Ville de Fourmies
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '59249'
+      - localisation . code insee = "59249"
       - vélo . électrique
   valeur: 300€
   plafond: vélo . prix
@@ -364,7 +364,7 @@ aides . fourmies:
 aides . flandre intérieure:
   remplace: intercommunalité
   titre: Communauté de Communes de Flandre Intérieure
-  applicable si: localisation . epci = 'CC de Flandre Intérieure'
+  applicable si: localisation . epci = "CC de Flandre Intérieure"
   valeur: 20% * vélo . prix
   plafond:
     somme:
@@ -391,7 +391,7 @@ aides . guirec:
   titre: Ville de Guirec
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '22168'
+      - localisation . code insee = "22168"
       - vélo . électrique
   valeur: 10% * vélo . prix
   plafond: 100€
@@ -404,7 +404,7 @@ aides . vexin normand:
   titre: Vexin Normand
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC du Vexin Normand'
+      - localisation . epci = "CC du Vexin Normand"
       - vélo . électrique
   valeur: 150€
   meta:
@@ -419,7 +419,7 @@ aides . val-de-reuil:
     d'occasion à usage personnel.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '27701'
+      - localisation . code insee = "27701"
       - vélo . électrique ou mécanique
   valeur: 50% * vélo . prix
   plafond: 200€
@@ -431,7 +431,7 @@ aides . val-de-reuil:
 aides . lisieux:
   remplace: commune
   titre: Ville de Lisieux
-  applicable si: localisation . code insee = '14366'
+  applicable si: localisation . code insee = "14366"
   variations:
     - si: vélo . cargo
       alors: 500 €
@@ -451,7 +451,7 @@ aides . saint-rémy-de-provence:
     200 euros d'aide pour l'achat d'un vélo à assistance électrique neuf.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '13100'
+      - localisation . code insee = "13100"
       - demandeur . âge . majeur
       - vélo . électrique ou mécanique
       - revenu fiscal de référence par part <= plafond état
@@ -487,7 +487,7 @@ aides . taillan-médoc:
     cumulable avec les aides de Bordeaux Métropole et de l'État.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '33519'
+      - localisation . code insee = "33519"
       - une de ces conditions:
           - vélo . électrique
           - vélo . motorisation
@@ -504,7 +504,7 @@ aides . ried de marckolsheim:
     pour vélo de tout type (neuf ou d'occasion). Cette aide est de 75€ pour
     l'achat d'un vélo acheté chez un revendeur situé sur le territoire du PETR
     Sélestat – Alsace Centrale, 50€ sinon.
-  applicable si: localisation . epci = 'CC du Ried de Marckolsheim'
+  applicable si: localisation . epci = "CC du Ried de Marckolsheim"
   valeur: 75€
   plafond: vélo . prix
   meta:
@@ -520,7 +520,7 @@ aides . mont de marsan:
     musculaire sans assistance.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA Mont de Marsan Agglomération'
+      - localisation . epci = "CA Mont de Marsan Agglomération"
       - demandeur . âge . majeur
       - vélo . électrique ou mécanique
   valeur:
@@ -546,7 +546,7 @@ aides . château-thierry:
   description: Aide a l'acquisition d'un velo avec ou sans assistance electrique.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA de la Région de Château-Thierry'
+      - localisation . epci = "CA de la Région de Château-Thierry"
       - demandeur . âge . majeur
       - vélo . état . neuf
       - vélo . électrique ou mécanique
@@ -570,7 +570,7 @@ aides . val-revermont:
     de la mairie pour plus d'informations.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '01426'
+      - localisation . code insee = "01426"
       - vélo . électrique ou mécanique
   valeur: 100€
   plafond: vélo . prix
@@ -585,7 +585,7 @@ aides . vallée de villé:
     La Communauté de Communes vous aide à hauteur de 50€ pour l'achat de votre
     vélo neuf ou d'occasion, chez un revendeur situé sur le territoire du PETR
     Sélestat Alsace Central.
-  applicable si: localisation . epci = 'CC de la Vallée de Villé'
+  applicable si: localisation . epci = "CC de la Vallée de Villé"
   valeur: 50€
   plafond: vélo . prix
   meta:
@@ -603,7 +603,7 @@ aides . selestat:
     Alsace Centrale, 50€ sinon.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC de Sélestat'
+      - localisation . epci = "CC de Sélestat"
       - vélo . électrique ou mécanique
   valeur: 75€
   plafond: vélo . prix
@@ -622,7 +622,7 @@ aides . eckbolsheim:
     l'année 2024, elle ne sera plus versée à partir du 1er janvier 2025.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '67118'
+      - localisation . code insee = "67118"
       - vélo . état . neuf
       - vélo . électrique
   valeur: 10% * vélo . prix
@@ -638,7 +638,7 @@ aides . coeur de nacre:
   description: Aide pour l'achat d'un vélo à assistance électrique, neuf ou d'occasion.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Coeur de Nacre'
+      - localisation . epci = "CC Coeur de Nacre"
       - vélo . électrique
   variations:
     - si: revenu fiscal de référence par part <= 15000 €/an
@@ -661,7 +661,7 @@ aides . arve salève:
     jusqu'au 30 novembre 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Arve et Salève'
+      - localisation . epci = "CC Arve et Salève"
       - demandeur . âge > 12 an
   valeur:
     variations:
@@ -756,7 +756,7 @@ aides . yvetot normandie:
     d'occasion. Cette aide est limitée à une enveloppe budgétaire annuelle.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Yvetot Normandie'
+      - localisation . epci = "CC Yvetot Normandie"
       - une de ces conditions:
           - vélo . électrique ou mécanique
           - vélo . adapté
@@ -781,7 +781,7 @@ aides . vallées du clain:
     Dispositif d'aide à l'achat d'un vélo électrique renouvelé pour 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC des Vallées du Clain'
+      - localisation . epci = "CC des Vallées du Clain"
       - demandeur . âge . majeur
       - vélo . électrique
   valeur: 25% * vélo . prix
@@ -805,7 +805,7 @@ aides . cote d'or:
     Dispositif valable jusqu'au 31 décembre 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . département = '21'
+      - localisation . département = "21"
       - vélo . électrique
       - vélo . état . neuf
   valeur:
@@ -833,7 +833,7 @@ aides . louvigny:
     des besoins professionnels comme personnels aux habitants de la ville.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '14383'
+      - localisation . code insee = "14383"
       - revenu fiscal de référence par part <= 13489 €/an
       - une de ces conditions:
           - vélo . mécanique simple
@@ -853,7 +853,7 @@ aides . pays de la loire:
     abonnés Aléop.
   applicable si:
     toutes ces conditions:
-      - localisation . région = '52'
+      - localisation . région = "52"
       - une de ces conditions:
           - vélo . pliant
           - vélo . électrique
@@ -886,7 +886,7 @@ aides . annecy:
     partenaires du Grand Annecy.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA du Grand Annecy'
+      - localisation . epci = "CA du Grand Annecy"
       - demandeur . âge . majeur
       - revenu fiscal de référence par part
   valeur:
@@ -986,7 +986,7 @@ aides . saint-émilionnais:
     du territoire pour l'année 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC du Grand Saint Emilionnais'
+      - localisation . epci = "CC du Grand Saint Emilionnais"
       - vélo . électrique ou mécanique
       - vélo . prix >= 200€
   valeur: 200€
@@ -1022,7 +1022,7 @@ aides . département somme:
     après le 17 mars 2020.
   applicable si:
     toutes ces conditions:
-      - localisation . département = '80'
+      - localisation . département = "80"
       - vélo . état . neuf
       - vélo . électrique
   valeur: 25% * vélo . prix
@@ -1039,7 +1039,7 @@ aides . département somme:
 #     Aide de 10% du prix du vélo à assistance électrique neuf, plafonnée à 100€.
 #   applicable si:
 #     toutes ces conditions:
-#       - localisation . epci = 'CA Lannion-Trégor Communauté'
+#       - localisation . epci = "CA Lannion-Trégor Communauté"
 #       - demandeur . âge . majeur
 #       - foyer . imposable = non
 #       - vélo . état . neuf
@@ -1096,7 +1096,7 @@ aides . bonus vélo:
     délai, il ne sera plus possible de bénéficier du bonus.
   applicable si:
     toutes ces conditions:
-      - localisation . pays = 'France'
+      - localisation . pays = "France"
       - demandeur . âge . majeur
       - une de ces conditions:
           - vélo . électrique ou mécanique
@@ -1155,7 +1155,7 @@ aides . prime à la conversion:
     inclus.
   applicable si:
     toutes ces conditions:
-      - localisation . pays = 'France'
+      - localisation . pays = "France"
       - demandeur . âge . majeur
       - une de ces conditions:
           - revenu fiscal de référence par part <= 24900 €/an
@@ -1179,7 +1179,7 @@ aides . prime à la conversion:
 aides . prime à la conversion . surprime ZFE:
   applicable si:
     toutes ces conditions:
-      - localisation . pays = 'France'
+      - localisation . pays = "France"
       - localisation . ZFE
   titre: Surprime Zone à Faibles Émissions (ZFE)
   description: >
@@ -1207,7 +1207,7 @@ aides . avignon:
     d'occasion ou pour l'achat d'équipements cyclables de sécurité.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '84007'
+      - localisation . code insee = "84007"
       - une de ces conditions:
           - vélo . électrique
           - vélo . mécanique simple
@@ -1275,7 +1275,7 @@ aides . riviera francaise:
     décembre 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA de la Riviera Française'
+      - localisation . epci = "CA de la Riviera Française"
       - demandeur . âge . majeur
       - vélo . électrique
       - vélo . état . neuf
@@ -1294,7 +1294,7 @@ aides . luberon:
     assistance électrique.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA Luberon Monts de Vaucluse'
+      - localisation . epci = "CA Luberon Monts de Vaucluse"
       - demandeur . âge >= 16 an
       - une de ces conditions:
           - vélo . électrique
@@ -1335,7 +1335,7 @@ aides . montpellier vélo adapté:
     Handi-Vélo".
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'Montpellier Méditerranée Métropole'
+      - localisation . epci = "Montpellier Méditerranée Métropole"
       - aides . département hérault vélo adapté > 0€
       - vélo . état . neuf
   valeur: 50% * vélo . prix
@@ -1357,7 +1357,7 @@ aides . montagnole:
     Limite de dépôt des dossiers pour l'année 2024 : 31 décembre 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '73160'
+      - localisation . code insee = "73160"
       - vélo . électrique
       - vélo . prix >= 1200 €
   valeur: 200€
@@ -1372,7 +1372,7 @@ aides . castelnau de médoc:
     Aide à l'acquisition d'un vélo à assistance électrique neuf.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '33104'
+      - localisation . code insee = "33104"
       - demandeur . âge . majeur
       - revenu fiscal de référence par part <= plafond état
       - vélo . état . neuf
@@ -1391,7 +1391,7 @@ aides . aix les bains:
     montant TTC du vélo, dans la limite de 250 € et des crédits disponibles.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '73008'
+      - localisation . code insee = "73008"
       - vélo . électrique
       - vélo . état . neuf
   valeur: 10% * vélo . prix
@@ -1432,7 +1432,7 @@ aides . pau:
     communes membres du Syndicat Mixte Pau Béarn Pyrénées Mobilités, aux
     professionnels de très petite entreprise de moins de 10 salariés, aux
     acteurs de la cyclo-logistique implantés sur le territoire.
-  applicable si: localisation . epci = 'CA Pau Béarn Pyrénées'
+  applicable si: localisation . epci = "CA Pau Béarn Pyrénées"
   valeur: 15% * vélo . prix
   plafond:
     variations:
@@ -1463,7 +1463,7 @@ aides . lescar:
     Pyrénées Mobilités.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '64335'
+      - localisation . code insee = "64335"
       - revenu fiscal de référence par part <= 20000 €/an
       - aides . pau > 0€
   variations:
@@ -1518,7 +1518,7 @@ aides . boulonnais:
     personnes en recherche d'emploi.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA du Boulonnais'
+      - localisation . epci = "CA du Boulonnais"
       - demandeur . âge . majeur
       - une de ces conditions:
           - demandeur . statut . salarié
@@ -1540,7 +1540,7 @@ aides . tulle:
   description: Chèque Vélo Electrique du dispositif "L'agglo à vélo !" 2024.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA Tulle Agglo'
+      - localisation . epci = "CA Tulle Agglo"
       - vélo . électrique
   variations:
     - si: revenu fiscal de référence par part <= (1799 €/mois * 12 mois/an)
@@ -1568,7 +1568,7 @@ aides . département hérault:
   # pour une carriole.
   applicable si:
     toutes ces conditions:
-      - localisation . département = '34'
+      - localisation . département = "34"
       - demandeur . âge . majeur
       - vélo . électrique
       - vélo . état . neuf
@@ -1601,7 +1601,7 @@ aides . département hérault vélo adapté:
   # neuf et d'occasion.
   applicable si:
     toutes ces conditions:
-      - localisation . département = '34'
+      - localisation . département = "34"
       - demandeur . en situation de handicap
       - demandeur . âge . majeur
       - vélo . adapté
@@ -1620,7 +1620,7 @@ aides . oise:
     tout achat effectué entre 1er juillet 2023 et le 31 mars 2024).
   applicable si:
     toutes ces conditions:
-      - localisation . département = '60'
+      - localisation . département = "60"
       - une de ces conditions:
           - vélo . électrique ou mécanique
           - vélo . motorisation
@@ -1665,7 +1665,7 @@ aides . creusot-montceau:
     communes membres de la Communauté Urbaine Creusot-Montceau.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CU Le Creusot Montceau-les-Mines'
+      - localisation . epci = "CU Le Creusot Montceau-les-Mines"
       - revenu fiscal de référence par part <= (2314 €/mois * 12 mois/an)
       - une de ces conditions:
           - vélo . électrique ou mécanique
@@ -1736,7 +1736,7 @@ aides . somme sud-ouest:
     rétroactive pour les vélos achetés depuis le 1er janvier 2023.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Somme Sud-Ouest'
+      - localisation . epci = "CC Somme Sud-Ouest"
       - demandeur . âge . majeur
       - vélo . état . neuf
       - vélo . électrique
@@ -1760,7 +1760,7 @@ aides . haut val de sèvre:
     dossier.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Haut Val de Sèvre'
+      - localisation . epci = "CC Haut Val de Sèvre"
       - demandeur . âge . majeur
       - vélo . électrique
       - une de ces conditions:
@@ -1794,7 +1794,7 @@ aides . pays des achards:
     suivant l'achat.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC du Pays des Achards'
+      - localisation . epci = "CC du Pays des Achards"
       - demandeur . âge . majeur
   valeur: 25% * vélo . prix
   plafond:
@@ -1816,7 +1816,7 @@ aides . fier et usses:
   description: Aide à l'achat d'un vélo
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Fier et Usses'
+      - localisation . epci = "CC Fier et Usses"
       - demandeur . âge . majeur
       - revenu fiscal de référence par part <= 30000 €/an
   valeur:
@@ -1876,7 +1876,7 @@ aides . dlvagglo:
     Limitée à 50 demandes pour 2025.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA Durance-Lubéron-Verdon Agglomération'
+      - localisation . epci = "CA Durance-Lubéron-Verdon Agglomération"
       - demandeur . âge . majeur
       - vélo . électrique
       - une de ces conditions:
@@ -1900,7 +1900,7 @@ aides . camon:
     grande surface, etc. Les achats sur internet ne sont pas acceptés.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '80164'
+      - localisation . code insee = "80164"
       - demandeur . âge . majeur
       - vélo . état . neuf
   valeur: 25% * vélo . prix
@@ -1934,7 +1934,7 @@ aides . brest:
     Métropole (pas d'achat en ligne).
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'Brest Métropole'
+      - localisation . epci = "Brest Métropole"
       - demandeur . âge . majeur
       - vélo . électrique
       - vélo . état . neuf
@@ -1978,7 +1978,7 @@ aides . villefranche beaujolais saône:
     d'occasion.
 
     Le dispositif est prolongé jusqu'au 31 décembre 2025.
-  applicable si: localisation . epci = 'CA Villefranche Beaujolais Saône'
+  applicable si: localisation . epci = "CA Villefranche Beaujolais Saône"
   valeur:
     variations:
       - si: vélo . électrique
@@ -2010,7 +2010,7 @@ aides . ville-sur-jarnioux:
     habitant·es qui ont bénéficié de l'aide de la CAVBS.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '69265'
+      - localisation . code insee = "69265"
       - aides . villefranche beaujolais saône > 0€
   valeur: 50% * vélo . prix
   plafond:
@@ -2030,7 +2030,7 @@ aides . sèvre et loire:
     un vélo-cargo, ou un vélo pliant.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Sèvre et Loire'
+      - localisation . epci = "CC Sèvre et Loire"
       - demandeur . âge . majeur
       - vélo . électrique
   valeur:
@@ -2067,7 +2067,7 @@ aides . cluses arve et montagnes:
     de 400€).
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Cluses-Arve et Montagnes'
+      - localisation . epci = "CC Cluses-Arve et Montagnes"
       - demandeur . âge . majeur
       - revenu fiscal de référence par part <= 36000 €/an
   valeur:
@@ -2122,7 +2122,7 @@ aides . grand poitiers adapté:
     retirer votre dossier de demande de subvention avant l’achat du vélo.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CU du Grand Poitiers'
+      - localisation . epci = "CU du Grand Poitiers"
       - demandeur . âge . majeur
       - vélo . adapté
   valeur: 25% * vélo . prix
@@ -2138,7 +2138,7 @@ aides . couesnon:
   description: Aide à l'acquisition d'un Vélo à Assistance Electrique (VAE).
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CC Couesnon Marches de Bretagne'
+      - localisation . epci = "CC Couesnon Marches de Bretagne"
       - demandeur . âge . majeur
       - vélo . état . neuf
       - vélo . électrique
@@ -2159,7 +2159,7 @@ aides . villers-sur-mer:
     Aide à l'acquisition d'un vélo classique ou à assistance électrique neuf.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '14754'
+      - localisation . code insee = "14754"
       - vélo . état . neuf
       - une de ces conditions:
           - vélo . électrique ou mécanique
@@ -2202,7 +2202,7 @@ aides . cébazat:
     des demandes le 31 octobre 2025.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '63063'
+      - localisation . code insee = "63063"
       - demandeur . âge . majeur
       - une de ces conditions:
           - vélo . électrique
@@ -2233,7 +2233,7 @@ aides . longuenesse:
     l'année 2025 et la demande déposée avant le 16 janvier 2026.
   applicable si:
     toutes ces conditions:
-      - localisation . code insee = '62525'
+      - localisation . code insee = "62525"
       - une de ces conditions:
           - vélo . électrique
           - vélo . adapté
@@ -2254,7 +2254,7 @@ aides . grand est:
     recevable, quelle que soit la date d’achat du vélo.
   applicable si:
     toutes ces conditions:
-      - localisation . région = '44'
+      - localisation . région = "44"
       - une de ces conditions:
           - demandeur . âge . majeur
           - demandeur . en situation de handicap
@@ -2308,7 +2308,7 @@ aides . laon:
     L'achat doit être effectué au plus tard avant le 31 décembre 2025.
   applicable si:
     toutes ces conditions:
-      - localisation . epci = 'CA du Pays de Laon'
+      - localisation . epci = "CA du Pays de Laon"
       - vélo . électrique
       - une de ces conditions:
           - vélo . prix <= 3000 €

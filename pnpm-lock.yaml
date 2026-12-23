@@ -12,14 +12,11 @@ importers:
         specifier: ^5.2.0
         version: 5.3.0
       '@publicodes/cli':
-        specifier: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942
-        version: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942
+        specifier: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@master
+        version: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@master
       '@publicodes/codemod':
-        specifier: https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@914
-        version: https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@914
-      '@publicodes/runtime':
-        specifier: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942
-        version: '@publicodes/cli@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942'
+        specifier: https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@master
+        version: https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@master
       publicodes:
         specifier: ^1.8.5
         version: 1.10.4
@@ -552,48 +549,38 @@ packages:
   '@oxc-project/types@0.127.0':
     resolution: {integrity: sha512-aIYXQBo4lCbO4z0R3FHeucQHpF46l2LbMdxRvqvuRuW2OxdnSkcng5B8+K12spgLDj93rtN3+J2Vac/TIO+ciQ==}
 
-  '@publicodes/cli-darwin-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@243bfa2a1c9943aa378807677fef24ed355f0972':
-    resolution: {integrity: sha512-K3ufsW/QbTq5dtMby1xu0GfQHut3q+QmCvt4mz9B/rtHVPiK9A3EGQAiwYWsNe24NKT92UzxhSRWfA6N6nL1+g==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@243bfa2a1c9943aa378807677fef24ed355f0972}
+  '@publicodes/cli-darwin-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
+    resolution: {integrity: sha512-fhqJ2ZSIbEd3PayHNQEuwwDEmdn0v4vXXK68yHCbxorm7uiy6Y5olfCSjHGI2yg0L8kYUVCM5OyAcEFq9S959w==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7}
     version: 2.0.0-alpha.5
     cpu: [arm64]
     os: [darwin]
-    hasBin: true
 
-  '@publicodes/cli-darwin-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-x64@243bfa2a1c9943aa378807677fef24ed355f0972':
-    resolution: {integrity: sha512-3ug5xKbGhYw71udxdh/xdvbkH1NmZ2LNNMjCM/8U8qD9gRGH/8ytJwyogoNMBJKlpQ2pzlODg0F/OJD7t8SsPw==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-x64@243bfa2a1c9943aa378807677fef24ed355f0972}
-    version: 2.0.0-alpha.5
-    cpu: [x64]
-    os: [darwin]
-    hasBin: true
-
-  '@publicodes/cli-linux-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@243bfa2a1c9943aa378807677fef24ed355f0972':
-    resolution: {integrity: sha512-azuBqDNjcGGYypeaYGOO4KINDI4dz0c7R/uMEVdoAYMg6HUaE3BtPNijGu8W/bGGpOyJmGfO1i+9UvcLz/Rh4A==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@243bfa2a1c9943aa378807677fef24ed355f0972}
+  '@publicodes/cli-linux-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
+    resolution: {integrity: sha512-LXwnPrqLkcXTRnWoa54o6QD31IT91GYW9EzeT3M2ZHJ7OlGZwe0ssn8yg/DemK/cv9UIrcPHLxq0bL1qzjW5BA==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7}
     version: 2.0.0-alpha.5
     cpu: [arm64]
     os: [linux]
-    hasBin: true
 
-  '@publicodes/cli-linux-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@243bfa2a1c9943aa378807677fef24ed355f0972':
-    resolution: {integrity: sha512-RecPwRVGvs5aTyc12c/z97YbBk2fNb1Z0VYSD/UMQjNHwpTwNS3liAZb+8GaDMRYWcr8Xt9pSS5+5OOyVToB0Q==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@243bfa2a1c9943aa378807677fef24ed355f0972}
+  '@publicodes/cli-linux-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
+    resolution: {integrity: sha512-M0xi2vSk+3P9usQodx/fL/LlFYpZObrcr7miPuBjfdiM4/z47HZ1MU3ZdqfEgWBURMCXxphUPE2G86CznmIhLg==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7}
     version: 2.0.0-alpha.5
     cpu: [x64]
     os: [linux]
-    hasBin: true
 
-  '@publicodes/cli-win32-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@243bfa2a1c9943aa378807677fef24ed355f0972':
-    resolution: {integrity: sha512-rVpY5HCPnt/HnnAG3QPNrNtZiaew/nTAOsOg1uQ75AkNV9vtXS5xOcbTP8SKM+ei4URIH72fBItg8h5zpYMVkQ==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@243bfa2a1c9943aa378807677fef24ed355f0972}
+  '@publicodes/cli-win32-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
+    resolution: {integrity: sha512-jvsw0Jsvi7XUP340lqji6cb/KlrtwFhc6w5Dlew+xdcwETILta6Y7Y0lq2VDk/IDJRrzMb/CSdeiMts7ZvSHMw==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7}
     version: 2.0.0-alpha.5
     cpu: [x64]
     os: [win32]
+
+  '@publicodes/cli@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@master':
+    resolution: {integrity: sha512-C3ym4UUUUV/uO6QHbr2g4YMnZ55t/cuYh3r4+yMlk5C5xclsl4odBL2bQIdAi+NZDBs1JUtHJg1ind47TbDIjQ==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@master}
+    version: 2.0.0-alpha.5
     hasBin: true
 
-  '@publicodes/cli@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942':
-    resolution: {integrity: sha512-KZOgXi4wD1ARn7O43yWoEZRCSSkd+uai76tt9PwKynynieYTNvNwF3PrpVEg6AlGouIX8wWG9KJnS6R2tR/dig==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942}
-    version: 2.0.0-alpha.5
-
-  '@publicodes/codemod@https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@914':
-    resolution: {integrity: sha512-rpFavderQRA1DpwJoW3x9iO7Tz9bDTSDC55a5yRDYAwVs929Pl4EEbHb6ePelF1b2rD8YIQ3P/mXFncI4xasxA==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@914}
-    version: 2.0.1-alpha.0
+  '@publicodes/codemod@https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@master':
+    resolution: {integrity: sha512-hV3Uxw6L+y+XkAnqk7cxzs2o6kC3QKAH8/acT2N2i/+oXkgb2trj/bPxAtH9jWyF93nZIZ9MQ9JaiGG0YF15Wg==, tarball: https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@master}
+    version: 2.0.0
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -2704,30 +2691,26 @@ snapshots:
 
   '@oxc-project/types@0.127.0': {}
 
-  '@publicodes/cli-darwin-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@243bfa2a1c9943aa378807677fef24ed355f0972':
+  '@publicodes/cli-darwin-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
     optional: true
 
-  '@publicodes/cli-darwin-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-x64@243bfa2a1c9943aa378807677fef24ed355f0972':
+  '@publicodes/cli-linux-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
     optional: true
 
-  '@publicodes/cli-linux-arm64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@243bfa2a1c9943aa378807677fef24ed355f0972':
+  '@publicodes/cli-linux-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
     optional: true
 
-  '@publicodes/cli-linux-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@243bfa2a1c9943aa378807677fef24ed355f0972':
+  '@publicodes/cli-win32-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7':
     optional: true
 
-  '@publicodes/cli-win32-x64@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@243bfa2a1c9943aa378807677fef24ed355f0972':
-    optional: true
-
-  '@publicodes/cli@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@942':
+  '@publicodes/cli@https://pkg.pr.new/publicodes/publicodes/@publicodes/cli@master':
     optionalDependencies:
-      '@publicodes/cli-darwin-arm64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@243bfa2a1c9943aa378807677fef24ed355f0972
-      '@publicodes/cli-darwin-x64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-x64@243bfa2a1c9943aa378807677fef24ed355f0972
-      '@publicodes/cli-linux-arm64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@243bfa2a1c9943aa378807677fef24ed355f0972
-      '@publicodes/cli-linux-x64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@243bfa2a1c9943aa378807677fef24ed355f0972
-      '@publicodes/cli-win32-x64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@243bfa2a1c9943aa378807677fef24ed355f0972
+      '@publicodes/cli-darwin-arm64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-darwin-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7
+      '@publicodes/cli-linux-arm64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-arm64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7
+      '@publicodes/cli-linux-x64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-linux-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7
+      '@publicodes/cli-win32-x64': https://pkg.pr.new/publicodes/publicodes/@publicodes/cli-win32-x64@a9dc8c0a7d255f01be83f776a3b410ad1400eda7
 
-  '@publicodes/codemod@https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@914':
+  '@publicodes/codemod@https://pkg.pr.new/publicodes/publicodes/@publicodes/codemod@master':
     dependencies:
       yaml: 2.9.1
 
